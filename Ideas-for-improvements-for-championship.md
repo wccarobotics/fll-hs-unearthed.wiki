@@ -10,3 +10,4 @@
   - Test different speeds
 - Don't push borders into home - probably not worth the time for just 5 points
 - Try to get scale pan more consistently
+- Test minecart at same angle as competition
