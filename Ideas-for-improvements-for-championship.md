@@ -6,6 +6,10 @@
 ## Innovation Project
 
 - Share innovation project with more people
+- Final proposal (this would be nice, but not required):
+  - What materials would you use to manufacture this?
+  - How much would it cost to make?  How much would you sell it for?
+  - Can you get feedback from anyone in manufacturing or industry and include it?
 - Add closing slide for innovation project summing up and emphasizing the impact it could have
 
 ## Robot design
