@@ -11,7 +11,17 @@
 ## Robot design
 
 - Show how many points each run gets
-- Put Building and Coding resources slide earlier in presentation
+- Put Building and Coding resources slide earlier in presentation (so when talking about attachments you can refer back to the one way door, for example)
+- Mission strategy
+  - Consider dropping the slide that shows the list of original and new & improved runs for time
+  - Have existing slide showing runs for qualifier
+    - Ideally add millstone run that we did the night before
+    - Show how many points each run could score and the total possible points
+  - Have new slide showing current runs
+    - Show possible points for each run and total points
+  - Possible script for these two slides:
+    - Here's how we applied our mission strategy for the qualifier tournament.  This first run on the right scores 100 points from 4 different missions.  We cross the board once and also do a lot of missions on the left side.
+    - And here's how we improved our runs for this tournament.  We've combined two of the runs we had on the left side into one and are also scoring 10 more points than we were from those missions.  We've also made our runs more reliable and added more runs or improved existing ones to score more points.
 - Show coding techniques (if used):
   - Drive then continue for faster runs (millstone mission would be a good candidate for this, also probably the end of all of the runs when the robot is going back home).
   - Move attachment motor at the same time as driving forward (probably requires manual python editing)
