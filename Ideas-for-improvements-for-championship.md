@@ -5,7 +5,7 @@
 
 ## Innovation Project
 
-- Share innovation project with more people
+- Sharing innovation project: Include picture of someone trying on the prototype if you have it
 - Final proposal (this would be nice, but not required):
   - What materials would you use to manufacture this?
   - How much would it cost to make?  How much would you sell it for?
