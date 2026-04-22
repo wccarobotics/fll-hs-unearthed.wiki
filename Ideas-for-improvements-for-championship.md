@@ -11,7 +11,7 @@
 ## Robot design
 
 - Show how many points each run gets
-- Put Building and Coding resources slide earlier in presentation (so when talking about attachments you can refer back to the one way door, for example)
+- Put Building and Coding resources slide after robot base / chair bot slides (so when talking about attachments you can refer back to the one way door, for example)
 - Mission strategy
   - Consider dropping the slide that shows the list of original and new & improved runs for time
   - Have existing slide showing runs for qualifier
@@ -22,6 +22,10 @@
   - Possible script for these two slides:
     - Here's how we applied our mission strategy for the qualifier tournament.  This first run on the right scores 100 points from 4 different missions.  We cross the board once and also do a lot of missions on the left side.
     - And here's how we improved our runs for this tournament.  We've combined two of the runs we had on the left side into one and are also scoring 10 more points than we were from those missions.  We've also made our runs more reliable and added more runs or improved existing ones to score more points.
+- Attachments
+  - Add picture of attachment #1.  Consider adding picture of the whole side of the field that it uses instead of just the picture of the silo
+  - Maybe don't identify the attachments by number, it might be better to name them based on the missions they do (or some other description)
+  - Consider adding angler artifacts attachment as example of an innovative attachment.  Depending on time we might cut it or the minecart / statue lifter attachment from the presentation.
 - Show coding techniques (if used):
   - Drive then continue for faster runs (millstone mission would be a good candidate for this, also probably the end of all of the runs when the robot is going back home).
   - Move attachment motor at the same time as driving forward (probably requires manual python editing)
