@@ -2,6 +2,9 @@
 # Judging presentations
 - Ask judges' names
 - Study and be very familiar with the rubrics: https://firstinspires.blob.core.windows.net/fll/challenge/2025-26/fll-challenge-unearthed-rubrics-color.pdf
+  - When judges ask you questions, try to think about whether they're asking about the innovation project, robot design, or core values when you answer.
+  - Also try to understand which rubric they're asking about
+  - Know how you meet each one of the rubrics.  That can help you better answer questions, but try not to only repeat what was in the presentation.
 
 ## Innovation Project
 
