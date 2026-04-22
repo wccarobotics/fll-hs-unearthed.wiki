@@ -26,3 +26,6 @@
 - Try to get scale pan more consistently
 - Test minecart at same angle as competition
 - Try using drive forward forever block (driving slowly) before starting attachment for Mission 11: Angler artifacts.  This may help keep the gears engaged.  If this works, include it in the robot design slides as an example of innovative code.
+- Record starting position of each run so that any team member can position robot correctly.
+- Make cheat sheet for each side of table with run program numbers and starting positions
+  - Be ready to update this for last minute changes :-)
