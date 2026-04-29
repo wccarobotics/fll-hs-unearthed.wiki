@@ -14,8 +14,6 @@ Center of left tire on center of black line 8 inches from right, 11 inches from 
 
 Right hub hole centered on black line 12 inches from back, 7 inches from north
 
-TODO - last straight drive: +100 mm
-
 # 4 - Surface brushing / map
 
 # 5 - Minecart / statue
