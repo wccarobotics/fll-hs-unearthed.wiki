@@ -151,7 +151,14 @@ And this is how it looks like when you’re digging.
 
 ## Mission Strategy
 
-**Sophie**
+**Sophie** - Our mission strategy was to:
+
+- Complete as many missions as possible
+- Choose missions that give the most points
+- Choose missions that are the easiest to score
+- Only cross the board once
+- Complete as many missions with the same attachment as possible
+
 
 
 
