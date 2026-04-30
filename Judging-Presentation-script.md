@@ -85,6 +85,40 @@ It works well in the heat, and you can take it off and set it next to you for sh
 
 **Angelo** - This is a new and improved version of the protection backpack.  It is made out of PVC pipe and a shower curtain.  At the mock dig we figured out that it works well in the heat and the rain.
 
+## Prototype 2 - Updated Version
+
+**Angelo** - And at the mock dig we figured out that the sides would flap, so we added two PVC pipe beams so it doesn’t flap anymore, and they can extend out to cover the person from the sun more.
+
+## Prototype 2 - Comparison of prototypes
+
+**Angelo** - And these are the three different versions of the protection backpack.  The original version was hitting the top and back of my head, and it only had a simple strap around my waist.  So at the mock dig we made it to where it would not hit the top or back of my head.  And the newest and improved versions of the protection backpack, like I told you, the beams extend out to protect you from the sun.  It also has a buckle so it is more reliable and doesn’t fall off.
+
+And this is how it looks like when you’re digging.
+
+## Sharing - At churches
+
+**Christopher** - We also shared our soliton with a wider community base by doing a presentation at 3 different churches.
+
+## Sharing - Robotics Night
+
+**Maximilian** - We had a robotics night at our school and we got some feedback from people.
+
+## Sharing - Robotics Night feedback
+
+**Maximilian** - Some of the feedback was to try making the backpack have clear sides so you can see your surroundings for safety.  And maybe have it tinted to protect from the sun.  Also try putting an ice pack in the backpack to keep you cool, and have a portable water bottle so you can sip water while you work.
+
+## Manufacturing
+
+**Tony** - TBD
+
+## Closing
+
+**Angelo** - TBD
+
+
+
+
+
 
 
 
