@@ -31,5 +31,61 @@ For example, archaeologists dig to uncover artifacts in places like deserts, jun
 
 ## Problem we chose to help solve
 
-**Tony**
+**Tony** - As a team, we narrowed down our selection to these six solutions.  As you can see, on the right is the problem that archaeologists have, and on the left is our solution.
+
+(next slide)
+
+After further research and feedback, we decided to do the protection backpack because it does not exist in this field, and all the other solutions either had problems with them or were already in use.
+
+## Solution proposal
+
+**Angelo** - And this is the innovation project that we chose.  It’s called the protection backpack.  And what it does is it extends out a shield to protect you from intense weather conditions like intense heat and rain.
+
+## First Archaeologist Feedback
+
+**Maximilian** - We got feedback from three different archaeologists.
+
+The first one said the backpack sounds useful, just try making it lightweight, since archaeologists have to walk a lot and carry other tools.
+
+## Second Archaeologist Feedback
+
+**Maximilian** - The second archaeologist also said the backpack sounds very useful, just try putting extra storage so there’s more room for extra tools.  She also said she would love it and thought it would be incredibly helpful.
+
+## Third Archaeologist Feedback
+
+**Christopher** - Our third archaeologist said the protection backpack is a good idea.  She said it’s important to keep people dry because soggy and wet clothes mean a soggy and uncomfortable archaeologist who can’t work as long as they were planning.
+
+## Key takeaways from Feedback
+
+**Christopher**
+
+- Make backpack lightweight
+- Does it have room for additional storage?
+- Can you easily see your surroundings?
+
+## Mock Archaeology Dig
+
+**Adelaide** - We did a mock archaeology dig to test our prototypes.
+
+We prepared the area and marked out a grid.
+
+It rained during the dig so we got to test out our prototype in heavy rain as well as the hot sun.
+
+Here are some pictures of the dig.
+
+We used shovels, trowels, and brushes to uncover artifacts and categorized them into 3 categories: Trash, Rocks, or Other
+
+## Prototype 1
+
+**Maximilian** - This is a simple model of the protection backpack made out of an umbrella and a small lightweight backpack.  When we tested it out in the dig we found out that it does not work well in the rain because it leaks water off the top into the dig area and also on to the person’s back.
+
+It works well in the heat, and you can take it off and set it next to you for shade.
+
+## Prototype 2
+
+**Angelo** - This is a new and improved version of the protection backpack.  It is made out of PVC pipe and a shower curtain.  At the mock dig we figured out that it works well in the heat and the rain.
+
+
+
+
 
