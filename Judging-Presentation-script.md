@@ -159,7 +159,25 @@ And this is how it looks like when you’re digging.
 - Only cross the board once
 - Complete as many missions with the same attachment as possible
 
+## Mission Strategy - Qualifier
 
+**Adelaide** - Here's how we applied our mission strategy for the qualifier tournament. This first run on the right scores 100 points from 4 different missions. We crossed the board once and also did a lot of missions on the left side.
+
+## Mission Strategy - Championship
+
+**Adelaide** - And here's how we improved our runs for this tournament. We've combined two of the runs we had on the left side into one and are also scoring 10 more points than we were from those missions. We've also made our runs more reliable and added more runs or improved existing ones to score more points.
+
+## Attachments
+
+**Christopher / Angelo**
+
+## Who worked on what?
+
+**Maximilian**
+
+## What we learned
+
+**Tony**
 
 
 
