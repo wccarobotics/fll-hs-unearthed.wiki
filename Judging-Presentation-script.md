@@ -115,7 +115,43 @@ And this is how it looks like when you’re digging.
 
 **Angelo** - TBD
 
+# Robot Design
 
+## Intro - First Year
+
+**Tony**
+
+## Robot Bases
+
+**Rebecca** - We built 4 different robot bases and tested them to find out which one would be best for us.
+
+## Testing Results
+
+**Rebecca** - We tested them by having them drive from one side of the robot table to the other and then back, and we measured how far off of the starting position they ended up.  These are the results of our testing.
+
+## Robot Base Decision
+
+**Rebecca** - We chose the chair bot because it was very accurate, easy to swap attachments, and was pretty small so it could fit in small spaces.
+
+## Building Resources - Robot Bases
+
+**Angelo** - Here are some building resources we used.  We got the robot base designs we tested from the Spike Prime software, a website called FLL Tutorials, and from our coach.
+
+## Building Resources - Lego Building
+
+**Christopher** - We learned how to make a one-way door from this YouTube video and used the design in two of our attachments.  We also learned some other building techniques from these two books.
+
+## Coding Resources
+
+**Tony**
+
+## Coding Plan
+
+**Tony**
+
+## Mission Strategy
+
+**Sophie**
 
 
 
