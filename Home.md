@@ -1,1 +1,3 @@
-Welcome to the fll-hs-unearthed wiki!
+- [[Ideas for improvements for championship]]
+- [[Judging Presentation script]]
+- [[Technician Cheat Sheet]]
