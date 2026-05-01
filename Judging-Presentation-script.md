@@ -183,7 +183,13 @@ This attachment also features a one-way door to complete the "Tip the scales" mi
 
 ## Minecart/Statue Attachments
 
+**Christopher** - This attachment lifts the minecart and the statue missions.  We use two L shaped beams to lower the end of it so that it has a better angle to get under the statue.  The sharper edge of this angled plate also helps with that.  Originally, the attachment only sat on top of one of our attachment motors.  But we found that sometimes we would forget and put it on the wrong motor, so we added these other frames so it sits on both motors and you can't mess it up.
+
 ## Angler Artifacts Attachments
+
+This is our most recent attachment.  It went through several iterations and we think it's pretty innovative.  You can raise the chest on the angler artifacts by pushing this lever repeatedly.  However, that can be slow.  So this attachment spins this gear directly which is much faster.
+
+Originally we had these gears coming out of the side of our robot.  That made it difficult for the robot to maneuver into the right position.  We realized we could apply a technique we learned from the LEGO Technic building books to change the angle of the axle with the gear on it.  That was an improvement, but eventually we realized it would be even better if the axle came out of the front of the robot instead of the side.  And finally, the gears would sometimes slip, so we found that using this rubber wheel actually made better contact and spun the gear on the mission model a lot better.
 
 ## Coding Plan
 
