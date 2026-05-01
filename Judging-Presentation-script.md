@@ -113,7 +113,11 @@ And this is how it looks like when you’re digging.
 
 ## Manufacturing Costs
 
+Here is what we would make the backpack out of and estimates of the costs.
+
 ## Final Product
+
+And here is our final product!
 
 ## Closing
 
@@ -149,10 +153,6 @@ And this is how it looks like when you’re digging.
 
 **Tony**
 
-## Coding Plan
-
-**Tony**
-
 ## Mission Strategy
 
 **Sophie** - Our mission strategy was to:
@@ -171,7 +171,23 @@ And this is how it looks like when you’re digging.
 
 **Adelaide** - And here's how we improved our runs for this tournament. We've combined two of the runs we had on the left side into one and are also scoring 10 more points than we were from those missions. We've also made our runs more reliable and added more runs or improved existing ones to score more points.
 
-## Attachments
+## Forge attachment
+
+**Christopher** - This is our attachment for our first run.  It has this bar which releases the ore blocks from the forge and flips the floor upright on "Who Lived Here?".  Originally we were having problems where if we weren't aligned perfectly the bar would run into the silo mission, or we'd miss completing the other missions.  So we made a bar which can swing in and out via an attachment motor, so we drive past the silo and then open it up to complete the missions.
+
+This attachment also features a one-way door to complete the "Tip the scales" mission.
+
+## Surface Brushing / Maps attachment
+
+**Angelo** - This attachment completes the Surface Brushing and map reveal missions.  It is a big improvement over what we had for the qualifier tournament, where we used two separate runs to score 40 points from those missions.  This attachment scores all 60 points in one run.  It features the one-way door design that we learned from that YouTube video to pick up the map piece.
+
+## Minecart/Statue Attachments
+
+## Angler Artifacts Attachments
+
+## Coding Plan
+
+**Tony**
 
 **Christopher / Angelo**
 
