@@ -107,9 +107,13 @@ And this is how it looks like when you’re digging.
 
 **Maximilian** - Some of the feedback was to try making the backpack have clear sides so you can see your surroundings for safety.  And maybe have it tinted to protect from the sun.  Also try putting an ice pack in the backpack to keep you cool, and have a portable water bottle so you can sip water while you work.
 
-## Manufacturing
+## Manufacturing Feedback
 
-**Tony** - TBD
+**Tony** - We wanted to take our project to the next level and figure out what it would take to manufacture and sell it.  We thought it would be similar to a tent, so we got feedback from someone who works at an outdoor company.  He said it was a creative idea that has excellent merit, and he told us the types of materials that are used to make tents.
+
+## Manufacturing Costs
+
+## Final Product
 
 ## Closing
 
